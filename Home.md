@@ -17,3 +17,9 @@ $ansible-playbook -i hosts deploy.yml
 
 ### To cleanup previously installed Vault/Consul  
 $ansible-playbook -i hosts deploy.yml -e force_install=true
+
+### To deploy using jenkins
+
+http://192.168.5.138:8080/job/Vault_Deploy/build?delay=0sec
+
+Provide the host ip after clicking on the above url.
