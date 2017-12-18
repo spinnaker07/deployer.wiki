@@ -3,9 +3,12 @@ Welcome to the deployer wiki!
 ## To Deploy Vault with Consul as backend: 
 ***
 
-### update the host info in the hosts file
+## git clone
+git clone https://github.com/spinnaker07/deployer.git
 
-$ vi
+### update the host info in the hosts file
+$ cd deployer
+$ vi host
 [server]
 add your host ip here
 
